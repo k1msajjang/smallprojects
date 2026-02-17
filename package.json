@@ -1,0 +1,17 @@
+{
+  "devDependencies": {
+    "tailwindcss": "^4.1.18"
+  },
+  "name": "authapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tailwindcss -i ./static/src/input.css -o ./static/dist/output.css --watch",
+    "build": "tailwindcss -i ./static/src/input.css -o ./static/dist/output.css --minify"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

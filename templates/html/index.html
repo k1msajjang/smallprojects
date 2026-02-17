@@ -1,0 +1,140 @@
+{% extends "html/base.html" %}
+
+{% block title %}Welcome - Ahyeon AN{% endblock %}
+
+{% block main %}
+
+<!-- Hero Section -->
+<div class="min-h-screen bg-gradient-to-br from-violet-600 via-purple-600 to-indigo-600">
+    
+    <!-- Navigation -->
+    <nav class="bg-white/10 backdrop-blur-md border-b border-white/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <h2 class="text-2xl font-bold text-white">Ahyeon AN</h2>
+                </div>
+                <div class="flex gap-4">
+                    <a href="/log" class="text-white hover:text-violet-200 font-medium transition">
+                        Login
+                    </a>
+                    <a href="/reg" class="bg-white text-violet-600 px-4 py-2 rounded-lg font-semibold hover:bg-violet-50 transition">
+                        Sign Up
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Content -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+        <div class="text-center">
+            <!-- Main Heading -->
+            <h1 class="text-5xl md:text-7xl font-bold text-white mb-6 leading-tight">
+                Welcome to<br>
+                <span class="bg-gradient-to-r from-yellow-300 to-pink-300 bg-clip-text text-transparent">
+                    Ahyeon Authorized Notes
+                </span>
+            </h1>
+            
+            <!-- Subheading -->
+            <p class="text-xl md:text-2xl text-violet-100 mb-12 max-w-3xl mx-auto">
+                Your secure, organized workspace for all your important notes and documents.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="/reg" class="bg-white text-violet-600 px-8 py-4 rounded-xl font-bold text-lg hover:bg-violet-50 hover:scale-105 transition-all transform shadow-xl">
+                    Get Started Free
+                </a>
+                <a href="#features" class="bg-white/10 backdrop-blur-sm text-white border-2 border-white/30 px-8 py-4 rounded-xl font-bold text-lg hover:bg-white/20 transition">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Features Section -->
+<div id="features" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-gray-900 mb-4">
+                Everything you need
+            </h2>
+            <p class="text-xl text-gray-600">
+                Powerful features to keep your notes organized and secure
+            </p>
+        </div>
+
+        <!-- Feature Grid -->
+        <div class="grid md:grid-cols-3 gap-8">
+            
+            <!-- Feature 1 -->
+            <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                <div class="w-12 h-12 bg-violet-100 rounded-xl flex items-center justify-center mb-4">
+                    <svg class="w-6 h-6 text-violet-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Secure & Private</h3>
+                <p class="text-gray-600">
+                    Your notes are encrypted and protected. Only you have access to your information.
+                </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                <div class="w-12 h-12 bg-indigo-100 rounded-xl flex items-center justify-center mb-4">
+                    <svg class="w-6 h-6 text-indigo-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Easy Organization</h3>
+                <p class="text-gray-600">
+                    Keep everything organized with tags, folders, and powerful search capabilities.
+                </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition">
+                <div class="w-12 h-12 bg-purple-100 rounded-xl flex items-center justify-center mb-4">
+                    <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                    </svg>
+                </div>
+                <h3 class="text-xl font-bold text-gray-900 mb-2">Lightning Fast</h3>
+                <p class="text-gray-600">
+                    Access your notes instantly from any device, anywhere in the world.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- CTA Section -->
+<div class="bg-gradient-to-r from-violet-600 to-indigo-600 py-16">
+    <div class="max-w-4xl mx-auto text-center px-4">
+        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+            Ready to get organized?
+        </h2>
+        <p class="text-xl text-violet-100 mb-8">
+            Join thousands of users who trust Ahyeon AN with their notes
+        </p>
+        <a href="/reg" class="inline-block bg-white text-violet-600 px-8 py-4 rounded-xl font-bold text-lg hover:bg-violet-50 hover:scale-105 transition-all transform shadow-xl">
+            Create Your Free Account
+        </a>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block footer %}
+<footer class="bg-gray-900 text-gray-400 py-8">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+        <p>&copy; 2024 Ahyeon Authorized Notes. All rights reserved.</p>
+    </div>
+</footer>
+{% endblock %}
